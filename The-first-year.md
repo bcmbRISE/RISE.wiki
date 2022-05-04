@@ -2,7 +2,7 @@ Welcome to UGA's Biochemistry and Molecular Biology department! Whether you're f
 
 ***
 
-### Where do I get?
+### Where do I get X?
 * Internet? 
 * Housing?
 
@@ -12,5 +12,6 @@ Welcome to UGA's Biochemistry and Molecular Biology department! Whether you're f
 * Ford fellowship
 * ARCS Foundation Scholar
 
+### Preparing for your first committee meeting
 
 ### **Things to do in Athens**
