@@ -1,4 +1,4 @@
-***Mandatory Courses***
+*Mandatory Courses*
 
 1) BCMB 8060 (2 credit hours): BMB Seminar. Must sign up every Fall/Spring Semester (NO summer Class).
 
