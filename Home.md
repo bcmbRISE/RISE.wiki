@@ -1,1 +1,1 @@
-Welcome to the RISE wiki! We have created this PhD survival guide for new PhD students entering the University of Georgia, Biochemistry and Molecular Biology program.
+Welcome to the RISE wiki! We have created this PhD survival guide for new PhD students entering the University of Georgia, Biochemistry and Molecular Biology program. Navigate to the sections on the right for more information!
